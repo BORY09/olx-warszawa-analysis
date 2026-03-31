@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Środowiska wirtualne
+venv/
+env/
+.venv/
+
+# Notebooki Jupyter
+.ipynb_checkpoints/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Dane wyjściowe i wykresy (tworzone automatycznie)
+data/output/
+
+# Logi
+*.log
+
+# IDE
+.vscode/
